@@ -214,48 +214,40 @@
 
 
     \section{Experience}
-        \vspace{0.2 cm}
-        \begin{onecolentry}
-    \fontsize{12 pt}{10 pt}\selectfont \textbf{Software Engineer, IBM Cloud}
-        \end{onecolentry}
-        \vspace{0.3 cm}
 
-        \begin{twocolentry}{
-            Jan 2025 - Present
-        }
-        \fontsize{11 pt}{10 pt}\selectfont \textbf{
-        Bare Metal Provisioning \& Control Plane Engineering
-        }
+        % ── IBM Cloud ──────────────────────────────────────────────────────
+        \begin{twocolentry}{Jan 2025 -- Present}
+            \textbf{\large Software Engineer, IBM Cloud}
         \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \textit{Bare Metal Provisioning \& Control Plane Engineering}
+        \end{onecolentry}
+        \vspace{0.1 cm}
 
         \begin{itemize}
             \item \textbf{Enhanced control plane reliability for bare metal provisioning:} Architected a \textbf{sidecar-based NFS mount workflow} to decouple storage readiness from provisioning, \textbf{eliminating race conditions} and \textbf{reducing pod startup failures} in Kubernetes-based control plane.
-            
             \item \textbf{Implemented cross-account networking in IBM Cloud VPC:} Delivered control plane enhancements to enable customer-owned VNIs across accounts, designing \textbf{IAM-integrated validation and authorization} for \textbf{secure multi-tenant access}.
-            
             \item \textbf{Engineered vendor-agnostic bare metal lifecycle management across Dell, Lenovo, and SMC:} Built \textbf{custom Kubernetes controllers} with declarative reconciliation loops to drive \textbf{IPMI and Redfish protocol interactions} across vendors, automating BIOS configuration, boot sequencing, and power control through desired-state control loops.
-
             \item \textbf{Led control plane development for block storage support on bare metal:} Drove end-to-end development spanning \textbf{API handlers and multiple controllers} across regional and zonal components, delivering block storage availability to bare metal instances with \textbf{consistent storage attachment across availability zones}.
         \end{itemize}
-
-        \vspace{0.1 cm} 
-
-        \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Kubernetes, Custom Controllers, Admission Webhooks, Distributed Systems, Control Plane Design, IAM, Bare Metal Provisioning, BMC, IPMI, Redfish, SmartNIC
-
-        \vspace{0.3 cm}
-
+        \vspace{0.1 cm}
         \begin{onecolentry}
-            \fontsize{12 pt}{10 pt}\selectfont \textbf{Software Engineer, SAP}
+            \small\textit{Skills: Golang, Kubernetes, Custom Controllers, Admission Webhooks, Distributed Systems, Control Plane Design, IAM, Bare Metal Provisioning, BMC, IPMI, Redfish, SmartNIC}
         \end{onecolentry}
-        \vspace{0.3 cm}
 
-         \begin{twocolentry}{
-            Jan 2022 - Jan 2025 (Primary)
-        }
-            \fontsize{11 pt}{10 pt}\selectfont \textbf{
-            Performance Testing SAAS Solution
-            }\end{twocolentry}
-        
+        \vspace{0.4 cm}
+
+        % ── SAP (Performance Testing) ───────────────────────────────────────
+        \begin{twocolentry}{Jan 2022 -- Jan 2025}
+            \textbf{\large Software Engineer, SAP}
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \textit{Performance Testing SaaS Solution}
+        \end{onecolentry}
+        \vspace{0.1 cm}
+
         \begin{itemize}
             \item \textbf{Kubernetes Operator (Control Plane Extension) for Performance Test Lifecycle:} Built a \textbf{Kubebuilder-based operator} extending the Kubernetes control plane with \textbf{custom CRDs and reconciliation loops} to orchestrate the full lifecycle of performance tests — script creation, load generation, metrics querying, and analysis — \textbf{enhancing test execution speed and accuracy}.
             \item \textbf{Boosted Product Adoption by 30\%:} \textbf{Architected support for} load testing systems \textbf{with asynchronous architectures}, enabling comprehensive, real-world performance testing across varied use cases.
@@ -263,67 +255,68 @@
             \item \textbf{Accelerated Load Testing Script Creation:} Engineered a Golang-based templating tool to automate k6 and JMeter script generation, enabling non-technical users to create production-ready test scripts without performance engineering expertise.
             \item \textbf{Led Training on Core Cloud Technologies:} Conducted 10+ training sessions on Kubernetes, Kyma runtime, microservice development, and cloud-native principles, enhancing technical proficiency across multiple teams.
         \end{itemize}
-        \vspace{0.1 cm} 
-        
-         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Go Templating, Kubebuilder, controller-runtime, Custom CRDs, Admission Webhooks, Kubernetes, Docker, Helm Charts, Argo Workflows, K6, Jmeter, Performance Engineering
-        
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Golang, Go Templating, Kubebuilder, controller-runtime, Custom CRDs, Admission Webhooks, Kubernetes, Docker, Helm Charts, Argo Workflows, K6, JMeter, Performance Engineering}
+        \end{onecolentry}
+
         \vspace{0.4 cm}
-        \begin{twocolentry}{
-            Jan 2024 - May 2024 (Focused)
-        }
-        \fontsize{11 pt}{10 pt}\selectfont \textbf{
-        Cloudfoundry Terraform Plugin Development
-        } \end{twocolentry}
-        
-        \vspace{0.2 cm}
+
+        % ── SAP (CloudFoundry) ──────────────────────────────────────────────
+        \begin{twocolentry}{Jan 2024 -- May 2024}
+            \textit{Cloud Foundry Terraform Plugin Development}
+        \end{twocolentry}
+        \vspace{0.1 cm}
+
         \begin{itemize}
             \item \textbf{Architected Open-Source Terraform Plugin:} Spearheaded development of the Cloud Foundry Terraform plugin using the Terraform plugin framework, enabling Fortune 500 companies to seamlessly integrate SAP BTP, driving customer adoption and ecosystem expansion.
-            \item \textbf{Implemented Deployment Strategies:} \textbf{Contributed} multiple fixes and features to \textbf{open-source projects}, particularly to the \textbf{Cloud Foundry Go Client}, introducing deployment strategies like \textbf{blue-green and rolling updates}. These enhancements enable \textbf{programmatic, zero-downtime application deployments}, improving functionality and reliability during updates
+            \item \textbf{Implemented Deployment Strategies:} \textbf{Contributed} multiple fixes and features to \textbf{open-source projects}, particularly to the \textbf{Cloud Foundry Go Client}, introducing deployment strategies like \textbf{blue-green and rolling updates}. These enhancements enable \textbf{programmatic, zero-downtime application deployments}, improving functionality and reliability during updates.
             \item \textbf{Engineered Robust Testing Framework:} Established comprehensive testing using go-vcr to record and simulate HTTP interactions, ensuring reliable test coverage and application stability.
         \end{itemize}
-        
-        \vspace{0.1 cm} 
-        
-         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Terraform plugin framework, Cloud Foundry, CI/CD, Open Source Contribution
-        
-        \vspace{0.5 cm}
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Golang, Terraform Plugin Framework, Cloud Foundry, CI/CD, Open Source Contribution}
+        \end{onecolentry}
 
-        \begin{twocolentry}{
-            June 2021 - Dec 2021
-        }
-        \fontsize{11 pt}{10 pt}\selectfont \textbf{
-        On-prem To Cloud Migration
-        }\end{twocolentry}
+        \vspace{0.4 cm}
+
+        % ── SAP (On-prem migration) ─────────────────────────────────────────
+        \begin{twocolentry}{June 2021 -- Dec 2021}
+            \textit{On-prem To Cloud Migration}
+        \end{twocolentry}
+        \vspace{0.1 cm}
 
         \begin{itemize}
             \item \textbf{Led Legacy Software Migration:} Orchestrated migration of legacy software to cloud platform, achieving zero downtime and maintaining 100\% feature parity during transition.
             \item \textbf{Implemented CI/CD Pipelines:} Designed end-to-end CI/CD pipelines integrating linting, testing, building, and deployment with SonarQube and Blackduck, ensuring code quality and compliance standards.
         \end{itemize}
-        
-        \vspace{0.1 cm} 
-        
-         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} NodeJS, Express, Github Actions, REST APIs, Microservice Architecture, SonarQube, Blackduck
-        
-        \vspace{0.5 cm}
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Node.js, Express, GitHub Actions, REST APIs, Microservice Architecture, SonarQube, Blackduck}
+        \end{onecolentry}
 
-        \begin{twocolentry}{
-            Sept 2020 - May 2021
-        }
-        \fontsize{11 pt}{10 pt}\selectfont \textbf{
-        Artificial Intelligence(AI) Core Infrastructure Resilience Initiative
-        }\end{twocolentry}
+        \vspace{0.4 cm}
+
+        % ── SAP (AI Infrastructure) ─────────────────────────────────────────
+        \begin{twocolentry}{Sept 2020 -- May 2021}
+            \textit{AI Core Infrastructure Resilience Initiative}
+        \end{twocolentry}
+        \vspace{0.1 cm}
 
         \begin{itemize}
             \item \textbf{Automated Infrastructure Provisioning:} Collaborated on automated solutions for \textbf{provisioning} tools such as \textbf{EFK stack, Prometheus, Grafana, and Loki} on \textbf{Kubernetes clusters} across hyperscalers including \textbf{AWS and GCP}, utilizing \textbf{Terraform} to enhance operational efficiency and consistency.
             \item \textbf{Hardened Kubernetes Cluster:} \textbf{Reduced container privileges} within \textbf{Kubernetes environments}, implementing \textbf{security best practices} to \textbf{minimize potential attack vectors}, and strengthening overall system integrity.
             \item \textbf{Hardened Docker Images:} Enhanced security posture by \textbf{hardening Docker images}, ensuring compliance with security standards, and reducing vulnerabilities in containerized applications.
         \end{itemize}
-        \vspace{0.1 cm} 
-        
-         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Elasticsearch, Fluentd, Kibana, Prometheus, Grafana, Loki, Kubernetes, Container Security, Docker , Terraform, Helm Charts
+        \vspace{0.1 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Elasticsearch, Fluentd, Kibana, Prometheus, Grafana, Loki, Kubernetes, Container Security, Docker, Terraform, Helm Charts}
+        \end{onecolentry}
 
-        \vspace{0.5 cm}
-        
+        \vspace{0.4 cm}
+
+        \newpage
+
     \section{Education}
         \vspace{0.20 cm}
 
@@ -351,33 +344,29 @@
         \end{onecolentry}
         
     \section{Awards and Certifications}
-        \vspace{0.20 cm}
 
-        \begin{itemize}
-            \item         
-            \begin{twocolentry}{
-                2024 – 2027
-            }
-            \href{https://www.credly.com/badges/8841b94f-d3d7-4eba-a2b4-8070866ba1c6}{AWS Certified Solutions Architect Associate}\end{twocolentry}
-            \item         
-            \begin{twocolentry}{
-                2024 – 2027
-            }
-            \href{https://www.credly.com/badges/6bac2314-8b12-4b97-b36d-8e328b8fe709}{Certified Kubernetes Administrator}\end{twocolentry}
-            \item         
-            \begin{twocolentry}{
-                2023 – 2024
-            }
-            Star Performer award winner\end{twocolentry}
-            \item         
-            \begin{twocolentry}{
-                2022 – 2023
-            }
-            Star Performer award winner\end{twocolentry}
-            \item         
-            \begin{twocolentry}{
-                2021 – 2022
-            }
-            Rising Star award winner\end{twocolentry}
-        \end{itemize}
+        \begin{twocolentry}{2024 -- 2027}
+            \href{https://www.credly.com/badges/8841b94f-d3d7-4eba-a2b4-8070866ba1c6}{AWS Certified Solutions Architect Associate}
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{twocolentry}{2024 -- 2027}
+            \href{https://www.credly.com/badges/6bac2314-8b12-4b97-b36d-8e328b8fe709}{Certified Kubernetes Administrator}
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{twocolentry}{2025 -- 2026}
+            Top Performer Award, IBM Cloud
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{twocolentry}{2023 -- 2024}
+            Star Performer Award, SAP
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{twocolentry}{2022 -- 2023}
+            Star Performer Award, SAP
+        \end{twocolentry}
+        \vspace{0.1 cm}
+        \begin{twocolentry}{2021 -- 2022}
+            Rising Star Award, SAP
+        \end{twocolentry}
+
 \end{document}

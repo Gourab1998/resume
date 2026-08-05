@@ -164,7 +164,7 @@
 
         \vspace{0.5 pt}
         \normalsize
-        \mbox{Cloud Infrastructure Engineer | Kubernetes | Distributed Systems} \\
+        \mbox{Cloud Infrastructure Engineer | Kubernetes Control Plane | Distributed Systems} \\
         \normalsize
         \mbox{Bengaluru}%
         \kern 5.0 pt%
@@ -183,20 +183,33 @@
     \end{header}
     \vspace{0.2 cm}
 
-    \section{Primary Skills}
+    \section{Skills}
         \begin{onecolentry}
-            \textbf{Languages:} Golang, Javascript
+            \textbf{Languages:} Golang, JavaScript
         \end{onecolentry}
 
         \vspace{0.2 cm}
 
         \begin{onecolentry}
-            \textbf{Runtimes \& Frameworks:} Kubebuilder, Nodejs, Express, Vuejs
+            \textbf{Kubernetes:} Custom Controllers, Admission Webhooks, CRDs, Kubebuilder, controller-runtime
         \end{onecolentry}
 
         \vspace{0.2 cm}
+
         \begin{onecolentry}
-            \textbf{Technologies:} Kubernetes, Distributed Systems, Docker, Terraform, Argo Workflows, Helm, Jenkins, AWS
+            \textbf{Infrastructure:} Kubernetes, Distributed Systems, Docker, Helm, Terraform, AWS, CI/CD, Argo Workflows
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{Hardware \& BMC:} Bare Metal Provisioning, IPMI, Redfish, BMC, SmartNIC
+        \end{onecolentry}
+
+        \vspace{0.2 cm}
+
+        \begin{onecolentry}
+            \textbf{Web:} Node.js, Express, Vue.js
         \end{onecolentry}
 
 
@@ -220,12 +233,14 @@
             
             \item \textbf{Implemented cross-account networking in IBM Cloud VPC:} Delivered control plane enhancements to enable customer-owned VNIs across accounts, designing \textbf{IAM-integrated validation and authorization} for \textbf{secure multi-tenant access}.
             
-            \item \textbf{Expanded multi-vendor bare metal support:} Integrated Dell GPU-based systems using \textbf{BMC-driven lifecycle management}, \textbf{automating BIOS configuration} and \textbf{enforcing deterministic boot sequencing}.
+            \item \textbf{Engineered vendor-agnostic bare metal lifecycle management across Dell, Lenovo, and SMC:} Built \textbf{custom Kubernetes controllers} with declarative reconciliation loops to drive \textbf{IPMI and Redfish protocol interactions} across vendors, automating BIOS configuration, boot sequencing, and power control through desired-state control loops.
+
+            \item \textbf{Led control plane development for block storage support on bare metal:} Drove end-to-end development spanning \textbf{API handlers and multiple controllers} across regional and zonal components, delivering block storage availability to bare metal instances with \textbf{consistent storage attachment across availability zones}.
         \end{itemize}
 
         \vspace{0.1 cm} 
 
-        \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Kubernetes, Distributed Systems, Control Plane Design, IAM, Bare Metal Provisioning, BMC/IPMI
+        \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Kubernetes, Custom Controllers, Admission Webhooks, Distributed Systems, Control Plane Design, IAM, Bare Metal Provisioning, BMC, IPMI, Redfish, SmartNIC
 
         \vspace{0.3 cm}
 
@@ -242,15 +257,15 @@
             }\end{twocolentry}
         
         \begin{itemize}
-            \item \textbf{Performance Test Lifecycle Operator in Golang:} Developed an operator that \textbf{orchestrates the entire lifecycle of performance tests}, including script creation, generating load, querying metrics and analysis. This streamlined process\textbf{ enhanced test execution speed and accuracy}, providing teams with \textbf{immediate insights} into system performance.
+            \item \textbf{Kubernetes Operator (Control Plane Extension) for Performance Test Lifecycle:} Built a \textbf{Kubebuilder-based operator} extending the Kubernetes control plane with \textbf{custom CRDs and reconciliation loops} to orchestrate the full lifecycle of performance tests — script creation, load generation, metrics querying, and analysis — \textbf{enhancing test execution speed and accuracy}.
             \item \textbf{Boosted Product Adoption by 30\%:} \textbf{Architected support for} load testing systems \textbf{with asynchronous architectures}, enabling comprehensive, real-world performance testing across varied use cases.
-            \item \textbf{Boosted System Availability from 80\% to 98\%:} Implemented \textbf{migration and validation webhooks} to ensure backward compatibility and enhance validation, drastically improving \textbf{system uptime and reliability}.
+            \item \textbf{Boosted System Availability from 80\% to 98\%:} Implemented \textbf{Kubernetes mutating and validating admission webhooks} to enforce backward compatibility and schema validation at the \textbf{kube-apiserver admission layer}, drastically improving \textbf{system uptime and reliability}.
             \item \textbf{Accelerated Load Testing Script Creation:} Engineered a Golang-based templating tool to automate k6 and JMeter script generation, enabling non-technical users to create production-ready test scripts without performance engineering expertise.
             \item \textbf{Led Training on Core Cloud Technologies:} Conducted 10+ training sessions on Kubernetes, Kyma runtime, microservice development, and cloud-native principles, enhancing technical proficiency across multiple teams.
         \end{itemize}
         \vspace{0.1 cm} 
         
-         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Go Templating, Kubebuilder, Kubernetes, Docker, Helm Charts, Argo Workflows, K6, Jmeter, Performance Engineering
+         \fontsize{10 pt}{9 pt}\selectfont \textbf{Skills:-} Golang, Go Templating, Kubebuilder, controller-runtime, Custom CRDs, Admission Webhooks, Kubernetes, Docker, Helm Charts, Argo Workflows, K6, Jmeter, Performance Engineering
         
         \vspace{0.4 cm}
         \begin{twocolentry}{

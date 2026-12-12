@@ -1,0 +1,332 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot, % set margins without considering header and footer
+    top=1.8 cm, % seperation between body and page edge from the top
+    bottom=1.8 cm, % seperation between body and page edge from the bottom
+    left=1.8 cm, % seperation between body and page edge from the left
+    right=1.8 cm, % seperation between body and page edge from the right
+    footskip=0.8 cm, % seperation between body and footer
+    % showframe % for debugging 
+]{geometry} % for adjusting page geometry
+\usepackage{titlesec} % for customizing section titles
+\usepackage{tabularx} % for making tables with fixed width columns
+\usepackage{array} % tabularx requires this
+\usepackage[dvipsnames]{xcolor} % for coloring text
+\definecolor{primaryColor}{RGB}{0, 0, 0} % define primary color
+\usepackage{enumitem} % for customizing lists
+\usepackage{fontawesome5} % for using icons
+\usepackage{amsmath} % for math
+\usepackage[
+    pdftitle={Gourab Mukherjee - Platform Engineering Resume},
+    pdfauthor={Gourab Mukherjee},
+    pdfcreator={LaTeX with RenderCV},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref} % for links, metadata and bookmarks
+\usepackage[pscoord]{eso-pic} % for floating text on the page
+\usepackage{calc} % for calculating lengths
+\usepackage{bookmark} % for bookmarks
+\usepackage{lastpage} % for getting the total number of pages
+\usepackage{changepage} % for one column entries (adjustwidth environment)
+\usepackage{paracol} % for two and three column entries
+\usepackage{ifthen} % for conditional statements
+\usepackage{needspace} % for avoiding page brake right after the section title
+\usepackage{iftex} % check if engine is pdflatex, xetex or luatex
+
+% Ensure that generate pdf is machine readable/ATS parsable:
+\ifPDFTeX
+    \input{glyphtounicode}
+    \pdfgentounicode=1
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+\fi
+
+\usepackage{charter}
+
+% Some settings:
+\raggedright
+\AtBeginEnvironment{adjustwidth}{\partopsep0pt} % remove space before adjustwidth environment
+\pagestyle{empty} % no header or footer
+\setcounter{secnumdepth}{0} % no section numbering
+\setlength{\parindent}{0pt} % no indentation
+\setlength{\topskip}{0pt} % no top skip
+\setlength{\columnsep}{0.15cm} % set column seperation
+\pagenumbering{gobble} % no page numbering
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\vspace{1pt}\titlerule]
+
+\titlespacing{\section}{
+    % left space:
+    -1pt
+}{
+    % top space:
+    0.25 cm
+}{
+    % bottom space:
+    0.15 cm
+} % section title spacing
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\small$\bullet$}}$} % custom bullet points
+\newenvironment{highlights}{
+    \begin{itemize}[
+        topsep=0.08 cm,
+        parsep=0.08 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=0 cm + 10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights
+
+\newenvironment{highlightsforbulletentries}{
+    \begin{itemize}[
+        topsep=0.08 cm,
+        parsep=0.08 cm,
+        partopsep=0pt,
+        itemsep=0pt,
+        leftmargin=10pt
+    ]
+}{
+    \end{itemize}
+} % new environment for highlights for bullet entries
+
+\newenvironment{onecolentry}{
+    \begin{adjustwidth}{
+        0 cm + 0.00001 cm
+    }{
+        0 cm + 0.00001 cm
+    }
+}{
+    \end{adjustwidth}
+} % new environment for one column entries
+
+\newenvironment{twocolentry}[2][]{
+    \onecolentry
+    \def\secondColumn{#2}
+    \setcolumnwidth{\fill, 5.5 cm}
+    \begin{paracol}{2}
+}{
+    \switchcolumn \raggedleft \secondColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for two column entries
+
+\newenvironment{threecolentry}[3][]{
+    \onecolentry
+    \def\thirdColumn{#3}
+    \setcolumnwidth{, \fill, 4.5 cm}
+    \begin{paracol}{3}
+    {\raggedright #2} \switchcolumn
+}{
+    \switchcolumn \raggedleft \thirdColumn
+    \end{paracol}
+    \endonecolentry
+} % new environment for three column entries
+
+\newenvironment{header}{
+    \setlength{\topsep}{0pt}\par\kern\topsep\centering\linespread{1.4}
+}{
+    \par\kern\topsep
+} % new environment for the header
+
+% save the original href command in a new command:
+\let\hrefWithoutArrow\href
+
+\begin{document}
+    \newcommand{\AND}{\unskip
+        \cleaders\copy\ANDbox\hskip\wd\ANDbox
+        \ignorespaces
+    }
+    \newsavebox\ANDbox
+    \sbox\ANDbox{$|$}
+
+    \begin{header}
+        \fontsize{24 pt}{24 pt}\selectfont Gourab Mukherjee
+
+        \vspace{1 pt}
+        \normalsize
+        \mbox{\textbf{Senior Platform Engineer | Kubernetes Control Plane \& Operators | Distributed Systems}} \\
+        \normalsize
+        \mbox{Bengaluru}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{mailto:mukherjee.gourab1998@gmail.com}{mukherjee.gourab1998@gmail.com}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{tel:+91-912-244-03-94}{+919122440394}}%
+        \kern 5.0 pt%
+        \AND%
+        \kern 5.0 pt%
+        \mbox{\hrefWithoutArrow{https://www.linkedin.com/in/gourab-mukherjee-216469189}{LinkedIn}}%
+        \kern 5.0 pt%
+    \end{header}
+    \vspace{0.15 cm}
+
+    \section{Skills}
+        \begin{onecolentry}
+            \textbf{Languages \& Frameworks:} Golang, Node.js, JavaScript, Python, Bash
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \textbf{Kubernetes \& Control Plane:} Custom Operators/Controllers, CRDs, controller-runtime, Kubebuilder, Mutating \& Validating Admission Webhooks, Multi-tenancy, RBAC
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \textbf{Cloud Platform \& IaC:} Terraform (Plugin Framework), Docker, Helm, Argo Workflows, GitOps, AWS, IBM Cloud VPC, Cloud Foundry
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \textbf{Observability \& Reliability:} Prometheus, Grafana, Loki, EFK Stack, Zero-Downtime Deployments (Blue-Green/Canary), k6, JMeter
+        \end{onecolentry}
+        \vspace{0.10 cm}
+        \begin{onecolentry}
+            \textbf{Systems \& Bare Metal:} Bare Metal Provisioning, Redfish API, IPMI, BMC, SmartNIC, Distributed Block \& File Storage Attachment
+        \end{onecolentry}
+
+    \section{Experience}
+
+        % ── IBM Cloud ──────────────────────────────────────────────────────
+        \begin{twocolentry}{Jan 2025 -- Present}
+            \textbf{\large Platform Engineer, IBM Cloud}
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \textit{Bare Metal Provisioning \& Cloud Control Plane Engineering}
+        \end{onecolentry}
+        \vspace{0.08 cm}
+
+        \begin{itemize}[topsep=0.08cm, parsep=0.06cm, itemsep=0pt, leftmargin=12pt]
+            \item \textbf{Architected Resilient Storage Workflow for Kubernetes Control Plane:} Designed a \textbf{sidecar-based asynchronous NFS mount mechanism} that decoupled storage readiness from bare metal provisioning, \textbf{eliminating critical pod startup race conditions and mount failures} across high-value enterprise customer deployments.
+            \item \textbf{Engineered Multi-Tenant VPC Networking Control Plane:} Delivered control plane enhancements to enable customer-owned Virtual Network Interfaces (VNIs) in IBM Cloud VPC, integrating \textbf{granular IAM validation and authorization} to enforce \textbf{secure, zero-trust multi-tenant network isolation} across enterprise accounts.
+            \item \textbf{Built Declarative Bare Metal Kubernetes Operator across Multi-Vendor Fleet:} Developed custom Golang controllers with declarative reconciliation loops interfacing with \textbf{IPMI and Redfish APIs}, automating BIOS configuration, boot orchestration, and power control across \textbf{Dell, Lenovo, and Supermicro (SMC)} hardware fleets.
+            \item \textbf{Spearheaded Distributed Block Storage Control Plane:} Led end-to-end delivery of regional and zonal API handlers and reconciliation controllers, orchestrating \textbf{fault-tolerant, consistent block storage volume attachment} to bare metal instances across multiple Availability Zones.
+        \end{itemize}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Golang, Kubernetes, Custom Controllers, Admission Webhooks, Distributed Systems, Control Plane Design, IAM, Bare Metal Provisioning, BMC, IPMI, Redfish, SmartNIC}
+        \end{onecolentry}
+
+        \vspace{0.3 cm}
+
+        % ── SAP (Performance Testing IDP) ──────────────────────────────────
+        \begin{twocolentry}{Sept 2020 -- Jan 2025}
+            \textbf{\large Platform Engineer, SAP}
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \textit{Internal Developer Platform --- Cloud-Native Performance Testing SaaS}
+        \end{onecolentry}
+        \vspace{0.08 cm}
+
+        \begin{itemize}[topsep=0.08cm, parsep=0.06cm, itemsep=0pt, leftmargin=12pt]
+            \item \textbf{Developed Kubernetes Operator for Test Infrastructure Orchestration:} Engineered a production \textbf{Kubebuilder operator with custom CRDs} and reconciliation loops to automate dynamic load-generator pod scheduling, test lifecycle orchestration, and metrics querying, \textbf{cutting test execution cycle latency by 80\%}.
+            \item \textbf{Elevated Platform Availability from 80\% to 98\% via Admission Webhooks:} Implemented \textbf{mutating and validating admission webhooks} at the \texttt{kube-apiserver} layer to enforce CRD schema validation, policy guardrails, and non-breaking backward compatibility across platform releases.
+            \item \textbf{Scaled Platform Adoption across 45+ Enterprise Teams:} Architected support for load testing asynchronous and event-driven distributed architectures, expanding platform capabilities and onboarding \textbf{45+ engineering teams} across the enterprise.
+            \item \textbf{Built Developer Self-Service Tooling \& Automated Provisioning:} Created a Golang-based CLI and templating engine automating k6 and JMeter test generation from OpenAPI specs, \textbf{slashing test infrastructure provisioning and setup time from weeks to zero}.
+            \item \textbf{Championed Cloud-Native Platform Advocacy:} Mentored \textbf{100+ engineers} across 10+ technical workshops covering Kubernetes internals, Kyma runtime, custom controllers, and resilient microservice design.
+        \end{itemize}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Golang, Kubebuilder, controller-runtime, Custom CRDs, Admission Webhooks, Kubernetes, Docker, Helm, Argo Workflows, k6, JMeter, Performance Engineering}
+        \end{onecolentry}
+
+        \vspace{0.3 cm}
+
+        % ── SAP (CloudFoundry & Terraform) ─────────────────────────────────
+        \begin{onecolentry}
+            \textit{Cloud Foundry Terraform Provider \& Open-Source Infrastructure Tooling}
+        \end{onecolentry}
+        \vspace{0.08 cm}
+
+        \begin{itemize}[topsep=0.08cm, parsep=0.06cm, itemsep=0pt, leftmargin=12pt]
+            \item \textbf{Engineered Open-Source Terraform Provider for Multi-Cloud Provisioning:} Spearheaded development of the official Cloud Foundry Terraform Provider using the \textbf{Terraform Plugin Framework (Go)}, automating multi-tenant service provisioning and infrastructure lifecycle across \textbf{AWS, Azure, GCP, and Alibaba Cloud} on SAP BTP.
+            \item \textbf{Delivered Zero-Downtime Release Capabilities to Upstream Go SDK:} Contributed \textbf{blue-green and rolling deployment abstractions} to the open-source Cloud Foundry Go Client, enabling programmatic, zero-downtime microservice rollouts for hundreds of enterprise applications.
+            \item \textbf{Built Hermetic Integration Testing Harness:} Implemented mock recording pipelines with \texttt{go-vcr} to simulate complex API responses and network partitions, achieving \textbf{90\% test coverage} and preventing regressions in upstream provider releases.
+        \end{itemize}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Golang, Terraform Plugin Framework, Cloud Foundry, CI/CD, Open Source Contribution, go-vcr}
+        \end{onecolentry}
+
+        \vspace{0.3 cm}
+
+        % ── SAP (Cloud Infra, Observability & Security) ────────────────────
+        \begin{onecolentry}
+            \textit{Cloud Infrastructure, Observability \& Security Initiatives}
+        \end{onecolentry}
+        \vspace{0.08 cm}
+
+        \begin{itemize}[topsep=0.08cm, parsep=0.06cm, itemsep=0pt, leftmargin=12pt]
+            \item \textbf{Automated Multi-Cloud Observability Stack with Terraform:} Built modular Terraform configurations to provision and manage \textbf{Prometheus, Grafana, Loki, and EFK logging} across multi-tenant Kubernetes clusters on \textbf{AWS and GCP}, centralizing telemetry for distributed AI workloads.
+            \item \textbf{Hardened Kubernetes Cluster Security Posture:} Implemented container security guardrails, Pod Security Standards (PSS), least-privilege RBAC, and minimal hardened base images, eliminating critical CVEs across production fleets.
+            \item \textbf{Architected Enterprise CI/CD \& Compliance Pipelines:} Automated end-to-end GitHub Actions pipelines embedding SonarQube, Blackduck security scanning, and automated canary deployments, migrating mission-critical legacy workloads to cloud with zero downtime.
+        \end{itemize}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \small\textit{Skills: Terraform, Prometheus, Grafana, Loki, EFK, Kubernetes Security, Pod Security Standards, RBAC, Docker Hardening, GitHub Actions, SonarQube, Blackduck}
+        \end{onecolentry}
+
+        \vspace{0.3 cm}
+
+    \section{Education}
+        \vspace{0.10 cm}
+
+        \begin{twocolentry}{
+            2020 -- 2024
+        }
+        \textbf{BITS Pilani University}, Master of Technology (M.Tech) in Software Engineering\end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item CGPA: 8.1
+            \end{highlights}
+        \end{onecolentry}
+        \vspace{0.15 cm}
+        \begin{twocolentry}{
+            2017 -- 2020
+        }
+            \textbf{JRSU University}, Bachelor of Science (B.Sc) in Computer Science\end{twocolentry}
+
+        \vspace{0.08 cm}
+        \begin{onecolentry}
+            \begin{highlights}
+                \item CGPA: 8.8
+            \end{highlights}
+        \end{onecolentry}
+        
+        \vspace{0.2 cm}
+
+    \section{Awards and Certifications}
+        \vspace{0.10 cm}
+
+        \begin{twocolentry}{2024 -- 2027}
+            \href{https://www.credly.com/badges/8841b94f-d3d7-4eba-a2b4-8070866ba1c6}{\textbf{AWS Certified Solutions Architect -- Associate}}
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{twocolentry}{2024 -- 2027}
+            \href{https://www.credly.com/badges/6bac2314-8b12-4b97-b36d-8e328b8fe709}{\textbf{Certified Kubernetes Administrator (CKA)}}
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{twocolentry}{2025 -- 2026}
+            Top Performer Award, IBM Cloud
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{twocolentry}{2023 -- 2024}
+            Star Performer Award, SAP
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{twocolentry}{2022 -- 2023}
+            Star Performer Award, SAP
+        \end{twocolentry}
+        \vspace{0.08 cm}
+        \begin{twocolentry}{2021 -- 2022}
+            Rising Star Award, SAP
+        \end{twocolentry}
+
+\end{document}
